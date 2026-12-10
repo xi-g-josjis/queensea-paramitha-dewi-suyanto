@@ -1,10 +1,10 @@
-# Queensea
+# Queensea Paramitha Dewi Suyanto
 
 Kelas XI-G, SMAN 1 Kendal, Indonesia.
 
-![Foto Queensea](assets/photo.jpg)
+![Foto Queensea Paramitha Dewi Suyanto](assets/photo.jpg)
 
-Queensea adalah siswa kelas XI-G di SMAN 1 Kendal. Cita-citanya ia tulis sebagai "Baca buku sambil nyeduh teh disudut kota Praha", sebuah gambaran yang indah dan tenang sekaligus. Hobinya ia tulis sebagai "Apa aja yang bisa dikakuin", dan karakternya ia gambarkan sebagai "Baik hati layaknya bidadari kayangan". Harapannya adalah masuk ITB one shoot, dan kutipan yang ia pegang adalah tentang hidup yang masih panjang dan tentang menangis sampai mata kering kalau capek.
+Queensea Paramitha Dewi Suyanto adalah siswa kelas XI-G di SMAN 1 Kendal. Cita-citanya ia tulis sebagai "Baca buku sambil nyeduh teh disudut kota Praha", sebuah gambaran yang indah dan tenang sekaligus. Hobinya ia tulis sebagai "Apa aja yang bisa dikakuin", dan karakternya ia gambarkan sebagai "Baik hati layaknya bidadari kayangan". Harapannya adalah masuk ITB one shoot, dan kutipan yang ia pegang adalah tentang hidup yang masih panjang dan tentang menangis sampai mata kering kalau capek.
 
 ## Arah dan cita-cita
 
@@ -40,7 +40,7 @@ Kutipan ini cocok dengan Queensea karena ia percaya hidup tidak perlu selalu kua
 
 | Bagian | Isi |
 |---|---|
-| Nama | Queensea |
+| Nama | Queensea Paramitha Dewi Suyanto |
 | Kelas | XI-G, SMAN 1 Kendal |
 | Cita-cita | Baca buku sambil nyeduh teh disudut kota Praha |
 | Hobi | Apa aja yang bisa dikakuin |
